@@ -8,4 +8,5 @@ https://ekulabo.com/editor-extension-develop
 https://www.hanachiru-blog.com/entry/2020/10/19/120000  
 https://kan-kikuchi.hatenablog.com/entry/GUI_DrawTextureWithTexCoords  
 https://www.grezzo.co.jp/tech/archives/1864  
+https://ryo620.org/post/unity-editor-extending-02
 
